@@ -13,7 +13,7 @@ class Area {
 
         const activate = () => {
             const hoverValue = this.box.dataset.hoverValue;
-            if (hoverValue == null) return;
+            if (hoverValue == null || hoverValue == NaN) return;
             this.box.getElementsByTagName("tspan")[0].innerHTML = hoverValue;
             this.box.classList.add("result-correct");
         }
