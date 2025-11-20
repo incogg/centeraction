@@ -398,10 +398,17 @@ function reset() {
     }
 }
 
-
+document.getElementById("payout-bar")
 let showingResult = false;
 const submitButton = document.getElementById("submit-button");
 const payoutInput = document.getElementById("payout-input");
+const payoutBar = document.getElementById("payout-bar");
+
+payoutBar.addEventListener("submit", (e) => {
+    e.preventDefault();
+    submitButton.click();
+});
+
 submitButton.addEventListener("click", () => {
     if (!showingResult) {
         showingResult = true;
